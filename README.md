@@ -183,7 +183,7 @@ Future Enhancements
 
 ---
 
-Author
+Developer
 
 Abhishek Patel
 
